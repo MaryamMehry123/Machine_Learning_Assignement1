@@ -2,7 +2,7 @@
 📌 Overview
 This project applies Support Vector Machines (SVM) to classify three penguin species (Adelie, Chinstrap, and Gentoo) from the Palmer Penguins dataset using two morphological features: Culmen Length (mm) and Culmen Depth (mm). The experiment compares Linear SVM and RBF (Radial Basis Function) SVM, evaluates the impact of feature scaling and the regularization parameter C, and visualizes the dataset, decision boundaries, and support vectors.
 
-Author: Maryam Mehry (222167)
+Author: Maryam Mehry
 Course: Machine Learning & Predictive Analysis — Asian University for Women
 Instructor: Professor Kaushik Deb
 
